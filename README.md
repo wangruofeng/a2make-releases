@@ -1,10 +1,10 @@
 # A2Make 桌面版下载
 
-## 0.2.27
+## 0.2.28
 
-- [macOS · Apple Silicon（DMG）](https://github.com/wangruofeng/a2make-releases/releases/download/v0.2.27/a2make-0.2.27-arm64.dmg)：打开后将 A2Make 拖入「应用程序」。
-- [Windows · x64（安装程序）](https://github.com/wangruofeng/a2make-releases/releases/download/v0.2.27/a2make-setup-0.2.27-amd64.exe)：双击安装，然后从开始菜单打开。
-- [Linux · x64（安装脚本）](https://github.com/wangruofeng/a2make-releases/releases/download/v0.2.27/install.sh)：下载后在所在目录执行 `sh install.sh`，按提示安装 WebKitGTK。
+- [macOS · Apple Silicon（DMG）](https://github.com/wangruofeng/a2make-releases/releases/download/v0.2.28/a2make-0.2.28-arm64.dmg)：打开后将 A2Make 拖入「应用程序」。
+- [Windows · x64（安装程序）](https://github.com/wangruofeng/a2make-releases/releases/download/v0.2.28/a2make-setup-0.2.28-amd64.exe)：双击安装，然后从开始菜单打开。
+- [Linux · x64（安装脚本）](https://github.com/wangruofeng/a2make-releases/releases/download/v0.2.28/install.sh)：下载后在所在目录执行 `sh install.sh`，按提示安装 WebKitGTK。
 
 手动安装只需选择自己的平台。其余附件供自动更新或校验使用。
 
